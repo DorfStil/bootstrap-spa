@@ -1,0 +1,7 @@
+@use './colors';
+@use './fonts';
+@use './normalize';
+
+body {
+  font-family: var(--primary-font-family);
+}

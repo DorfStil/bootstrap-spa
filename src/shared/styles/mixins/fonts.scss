@@ -1,0 +1,32 @@
+@mixin setTextStyles($font-size, $line-height, $font-weight, $font-family: var(--inter-font)) {
+  font-size: $font-size;
+  line-height: $line-height;
+  font-weight: $font-weight;
+  font-family: $font-family;
+}
+
+/** Заголовки **/
+@mixin text-title-24-medium {
+  @include setTextStyles(24px, 1.2, 500);
+}
+
+/** Контент **/
+// light
+@mixin text-body-14-light {
+  @include setTextStyles(14px, 1.2, 300);
+}
+
+// regulars
+@mixin text-body-14-regular {
+  @include setTextStyles(14px, 1.2, 400);
+}
+
+// mediums
+@mixin text-body-14-medium {
+  @include setTextStyles(14px, 1.2, 500);
+}
+
+// bolds
+@mixin text-body-14-bold {
+  @include setTextStyles(14px, 1.2, 700);
+}

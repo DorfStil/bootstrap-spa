@@ -1,0 +1,13 @@
+@use 'sass:color';
+
+:root {
+  /*  ТЕКСТ */
+  --text-primary-color: rgb(7, 160, 195);
+  --text-secondary-color: rgb(28, 58, 65);
+
+  /*  БЕЛЫЕ */
+  --white-color: rgb(255, 255, 255);
+
+  /*  ЧЁРНЫЕ */
+  --black-color: rgb(0, 0, 0);
+}

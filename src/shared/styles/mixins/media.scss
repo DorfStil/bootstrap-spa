@@ -1,0 +1,104 @@
+$xs: 360px;
+$sm: 600px;
+$md: 1280px;
+$lg: 1440px;
+$xl: 1920px;
+
+// 0-360
+@mixin xs {
+  @media (max-width: $xs) {
+    @content;
+  }
+}
+
+// 0-599
+@mixin xs-sm {
+  @media (max-width: #{$sm - 1}) {
+    @content;
+  }
+}
+
+// 600-...
+@mixin sm {
+  @media (min-width: $sm) {
+    @content;
+  }
+}
+
+// 600-1279
+@mixin sm-md {
+  @media (min-width: $sm) and (max-width: #{$md - 1}) {
+    @content;
+  }
+}
+
+// 0-1279
+@mixin xs-md {
+  @media (max-width: #{$md - 1}) {
+    @content;
+  }
+}
+
+// 1280-...
+@mixin md {
+  @media (min-width: $md) {
+    @content;
+  }
+}
+
+// 0-1279
+@mixin xs-lg {
+  @media (max-width: #{$lg - 1}) {
+    @content;
+  }
+}
+
+// 1280-1439
+@mixin md-lg {
+  @media (min-width: $md) and (max-width: #{$lg - 1}) {
+    @content;
+  }
+}
+
+// 1440-...
+@mixin lg {
+  @media (min-width: $lg) {
+    @content;
+  }
+}
+
+// 1440-1919
+@mixin lg-xl {
+  @media (min-width: $lg) and (max-width: #{$xl - 1}) {
+    @content;
+  }
+}
+
+// 1920-...
+@mixin xl {
+  @media (min-width: $xl) {
+    @content;
+  }
+}
+
+@mixin adaptive-rule($rule, $for-xs, $for-sm, $for-md, $for-lg, $for-xl) {
+  @include xs {
+    #{$rule}: $for-xs;
+  }
+
+  @include sm {
+    #{$rule}: $for-sm;
+  }
+
+  @include md {
+    #{$rule}: $for-md;
+  }
+
+  @include lg {
+    #{$rule}: $for-lg;
+  }
+
+  @include xl {
+    #{$rule}: $for-xl;
+  }
+}
