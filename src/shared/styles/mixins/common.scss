@@ -1,0 +1,40 @@
+@mixin clamp($lines_count) {
+  display: -webkit-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-orient: vertical;
+  -webkit-box-orient: vertical;
+
+  @if $lines_count !=0 {
+    line-clamp: $lines_count;
+    -webkit-line-clamp: $lines_count;
+  }
+}
+
+@mixin set-variant($color, $hoverColor, $activeColor) {
+  color: $color;
+
+  &:hover {
+    color: $hoverColor;
+  }
+
+  &:active {
+    color: $activeColor;
+  }
+}
+
+@mixin set-extended-variant($color, $bgColor, $hoverColor, $activeColor) {
+  color: $color;
+  background-color: $bgColor;
+  border-color: $bgColor;
+
+  &:hover {
+    background-color: $hoverColor;
+    border-color: $hoverColor;
+  }
+
+  &:active {
+    background-color: $activeColor;
+    border-color: $activeColor;
+  }
+}
